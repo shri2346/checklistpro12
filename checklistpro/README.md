@@ -5,7 +5,8 @@
 View on Flare Coston2 Explorer:  
 https://coston2-explorer.flare.network/address/0x10c2b824eabF079E11e8fdDE9C3b3d2b7858D464
 
----
+<img width="1642" height="878" alt="image" src="https://github.com/user-attachments/assets/6cddc697-d6db-4012-bf7a-cecf7931c634" />
+
 
 ## **Project Description**
 This project is a decentralized Task Priority Manager built on the Flare Coston2 testnet.  
